@@ -1,0 +1,609 @@
+﻿<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مستر فایل نهایی رشد و نمو کودکان (دستیاری اطفال)</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --danger-bg: #ffebee;
+            --danger-border: #e57373;
+            --danger-text: #c62828;
+            --success-bg: #e8f5e9;
+            --success-border: #81c784;
+            --warning-bg: #fff3e0;
+            --warning-border: #ffb74d;
+            --text-color: #333;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: var(--text-color);
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1, h2, h3 {
+            color: var(--primary-color);
+        }
+
+        h1 {
+            text-align: center;
+            border-bottom: 4px solid var(--accent-color);
+            padding-bottom: 15px;
+            margin-bottom: 40px;
+            font-size: 2em;
+        }
+
+        h2 {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            margin-top: 50px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h3 {
+            border-bottom: 2px solid #eee;
+            padding-bottom: 8px;
+            margin-top: 0;
+            color: var(--accent-color);
+        }
+
+        /* 3-Column Layout */
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: 900px) {
+            .grid-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            height: fit-content;
+        }
+
+        /* Specialized Cards */
+        .card-danger { border-top: 5px solid var(--danger-border); }
+        .card-success { border-top: 5px solid var(--success-border); }
+        .card-warning { border-top: 5px solid var(--warning-border); }
+
+        .col-header {
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 15px;
+            padding: 8px;
+            border-radius: 5px;
+            background-color: #f8f9fa;
+            color: #555;
+            border: 1px solid #ddd;
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 12px 15px;
+            text-align: right;
+        }
+
+        th {
+            background-color: var(--accent-color);
+            color: white;
+            font-weight: bold;
+        }
+
+        tr:nth-child(even) { background-color: #f8f9fa; }
+        tr:hover { background-color: #e9ecef; }
+
+        /* Alerts and Boxes */
+        .alert {
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border-right: 5px solid;
+            font-size: 0.95em;
+        }
+
+        .alert-danger {
+            background-color: var(--danger-bg);
+            border-color: var(--danger-border);
+            color: var(--danger-text);
+        }
+
+        .alert-success {
+            background-color: var(--success-bg);
+            border-color: var(--success-border);
+            color: #2e7d32;
+        }
+
+        .alert-warning {
+            background-color: var(--warning-bg);
+            border-color: var(--warning-border);
+            color: #e65100;
+        }
+
+        /* Badges */
+        .badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.8em;
+            font-weight: bold;
+            color: white;
+            vertical-align: middle;
+        }
+        .bg-red { background-color: #e53935; }
+        .bg-blue { background-color: #1e88e5; }
+        .bg-green { background-color: #43a047; }
+
+        ul { padding-right: 20px; }
+        li { margin-bottom: 8px; }
+
+    </style>
+</head>
+<body>
+
+    <h1>👶 مستر فایل جامع رشد و نمو کودکان (منطبق بر رفرنس QB)</h1>
+
+    <h2>📉 بخش اول: الفبای رشد فیزیکی (وزن، قد، دور سر)</h2>
+    
+    <div class="grid-container">
+        <div class="card">
+            <div class="col-header">فیزیولوژی و نمای بالینی</div>
+            <h3>وزن (Weight)</h3>
+            <ul>
+                <li><strong>روزهای اول:</strong> نوزاد در چند روز اول ۵ تا ۱۰ درصد وزن کم می‌کند.</li>
+                <li><strong>برگشت به وزن تولد:</strong> در ۷ تا ۱۰ روزگی.</li>
+                <li><strong>سرعت رشد:</strong>
+                    <ul>
+                        <li>۳-۴ ماه اول: روزی ۲۰-۳۰ گرم.</li>
+                        <li>باقی سال اول: روزی ۱۵-۲۰ گرم.</li>
+                    </ul>
+                </li>
+            </ul>
+            <hr>
+            <h3>قد (Height)</h3>
+            <ul>
+                <li><strong>تولد:</strong> متوسط ۵۰ سانتی‌متر.</li>
+                <li><strong>۱ سالگی:</strong> ۷۵ سانتی‌متر (۵۰٪ افزایش).</li>
+                <li><strong>۴ سالگی:</strong> ۱۰۰ سانتی‌متر (۲ برابر قد تولد).</li>
+            </ul>
+            <hr>
+            <h3>دور سر (HC)</h3>
+            <ul>
+                <li><strong>تولد:</strong> متوسط ۳۵ سانتی‌متر.</li>
+                <li><strong>سرعت رشد:</strong>
+                    <ul>
+                        <li>۳ ماه اول: ماهی ۲ سانتی‌متر (جمعاً ۶ cm).</li>
+                        <li>ماه‌های بعد (تا ۱ سالگی): ماهی ۱ سانتی‌متر.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <div class="col-header">تشخیص و معیارها</div>
+            <h3>نقاط عطف وزن</h3>
+            <ul>
+                <li><span class="badge bg-blue">۲ برابر شدن</span> ۴ تا ۵ ماهگی.</li>
+                <li><span class="badge bg-blue">۳ برابر شدن</span> ۱ سالگی.</li>
+            </ul>
+            <hr>
+            <h3>فرمول پیش‌بینی قد نهایی</h3>
+            <div class="alert alert-warning">
+                <strong>پسر:</strong> (قد مادر + قد پدر + ۱۳) ÷ ۲<br>
+                <strong>دختر:</strong> (قد مادر + قد پدر - ۱۳) ÷ ۲
+            </div>
+            <p><em>مثال: پدر ۱۷۶، مادر ۱۶۴ ← دختر ۱۶۳.۵.</em></p>
+            <hr>
+            <h3>رفلکس‌های نوزادی ضروری</h3>
+            <p>چهار رفلکس باید ارزیابی شوند:</p>
+            <ol>
+                <li>رفلکس مورو (Moro)</li>
+                <li>رفلکس Rooting</li>
+                <li>رفلکس مکیدن (Sucking)</li>
+                <li>رفلکس آسیمتریک تونیک گردن</li>
+            </ol>
+        </div>
+
+        <div class="card card-danger">
+            <div class="col-header">نکات تستی، تله‌ها و پاتولوژی</div>
+            <div class="alert alert-danger">
+                ⚠️ <strong>تله شیردهی:</strong> اگر نوزاد ۳ روزه وزن کم کرده و ۵ بار ادرار دارد، شیرخشک ندهید. توصیه: افزایش دفعات شیردهی مادر.
+            </div>
+            <div class="alert alert-success">
+                ✅ نوزاد ۹ روزه با وزن تولد = عالی و طبیعی.
+            </div>
+            <hr>
+            <h3>علل اختلالات اندازه سر</h3>
+            <p><strong>🔴 ماکروسفالی:</strong></p>
+            <ul>
+                <li>سندرم الکساندر، سندرم سوتو، گانگلیوزیدوز</li>
+                <li>هیدروسفالی، موکوپلی‌ساکاریدوز، افیوژن ساب‌دورال</li>
+                <li>مگال‌انسفالی خانوادگی (دور سر بزرگ متناسب با والدین).</li>
+            </ul>
+            <p><strong>🔴 میکروسفالی (دور سر < صدک ۳):</strong></p>
+            <ul>
+                <li>۱. سوءتغذیه (کالری ناکافی)</li>
+                <li>۲. سندرم آنجلمن</li>
+                <li>۳. سندرم دولانژ</li>
+                <li>۴. اثرات الکل بر روی جنین</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2>📊 بخش دوم: الگوهای رشد و چارت‌ها</h2>
+    
+
+    <div class="grid-container">
+        <div class="card">
+            <div class="col-header">ابزارها و چارت‌ها</div>
+            <ul>
+                <li><strong>۰ تا ۲ سال:</strong> چارت WHO (وزن، قد خوابیده، دور سر).</li>
+                <li><strong>بالای ۲ سال:</strong> چارت CDC (وزن، قد ایستاده، BMI).</li>
+            </ul>
+            <hr>
+            <h3>محاسبه BMI</h3>
+            <p>$$BMI = \frac{Weight (kg)}{Height (m)^2}$$</p>
+            <ul>
+                <li><span class="badge bg-red">زیر صدک ۵</span> کم‌وزن (Underweight).</li>
+                <li><span class="badge bg-green">صدک ۵ تا ۸۵</span> وزن سالم.</li>
+                <li><span class="badge bg-blue">بالای ۹۵</span> چاقی.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <div class="col-header">الگوهای رشد (Differential Diagnosis)</div>
+            
+            <h4>۱. کوتاهی قد خانوادگی (Familial Short Stature)</h4>
+            <ul>
+                <li><strong>الگو:</strong> وزن، قد و دور سر همگی پایین (مثلاً صدک ۳) و موازی چارت.</li>
+                <li><strong>ویژگی:</strong> معاینه و تکامل نرمال. والدین کوتاه.</li>
+                <li><strong>اقدام:</strong> اطمینان‌بخشی (سالم است).</li>
+            </ul>
+
+            <h4>۲. کاهش رشد تطبیقی (Catch-down Growth)</h4>
+            <ul>
+                <li><strong>سن:</strong> بین ۶ تا ۱۸ ماهگی افت می‌کند.</li>
+                <li><strong>الگو:</strong> از صدک بالا به پایین می‌آید و آنجا می‌ماند.</li>
+                <li><strong>نکته:</strong> افت بیش از ۲ صدک اصلی ندارد. تکامل نرمال.</li>
+                <li><strong>اقدام:</strong> پیگیری (Follow up). نیاز به بررسی ندارد.</li>
+            </ul>
+
+            <h4>۳. کمبود کالری (FTT)</h4>
+            <ul>
+                <li><strong>ترتیب افت:</strong> اول وزن 📉، بعد قد 📉، آخر دور سر 📉.</li>
+            </ul>
+        </div>
+
+        <div class="card card-warning">
+            <div class="col-header">تله‌های غدد و متابولیک</div>
+            <div class="alert alert-danger">
+                🔴 <strong>کم‌کاری تیروئید (Hypothyroid):</strong>
+                برعکس FTT است! <br>
+                یعنی: <strong>افزایش صدک وزن</strong> به همراه <strong>کاهش صدک قد</strong>.<br>
+                <em>(کودک چاق و کوتاه = تیروئید چک شود)</em>
+            </div>
+            <div class="alert alert-warning">
+                ⚠️ اگر تمام پارامترها (وزن، قد، دور سر) زیر صدک ۵ باشد:
+                <ol>
+                    <li>کوتاهی قد فامیلیال</li>
+                    <li>تأخیر سرشتی رشد</li>
+                    <li>اختلال اندوکرین (عملکرد هیپوفیز)</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <h2>🧸 بخش سوم: تکامل (Development)</h2>
+
+    <h3>۱. جدول تکامل ۱۰۰ امتیازی</h3>
+    <table>
+        <thead>
+            <tr>
+                <th style="width:10%">سن</th>
+                <th>حرکات درشت (Gross Motor)</th>
+                <th>حرکات ظریف (Fine Motor) و اجتماعی</th>
+                <th>زبان (Language)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>۲ ماهگی</strong></td>
+                <td>گردن گرفتن، شانه بالا دادن</td>
+                <td>لبخند اجتماعی، تعقیب اشیاء با نگاه</td>
+                <td>غان و غون (Cooing)، با زنگ هوشیار می‌شود</td>
+            </tr>
+            <tr>
+                <td><strong>۴ ماهگی</strong></td>
+                <td>غلتیدن (رو به پشت)، سر عقب نمی‌افتد</td>
+                <td>دست‌ها را نگاه می‌کند</td>
+                <td>خنده بلند، جیغ می‌زند</td>
+            </tr>
+            <tr>
+                <td><strong>۶ ماهگی</strong></td>
+                <td><strong>نشستن به تنهایی</strong></td>
+                <td>شیشه شیر را نگه می‌دارد، دست‌به‌دست کردن</td>
+                <td>سر و صدای نامفهوم (Babbling)</td>
+            </tr>
+            <tr>
+                <td><strong>۹ ماهگی</strong></td>
+                <td>می‌ایستد (با کمک)، خزیدن</td>
+                <td><strong>بای‌بای</strong>، قایم‌موشک، گرفتن با انگشتان (Pincer)</td>
+                <td>"ماما/بابا" غیر اختصاصی</td>
+            </tr>
+            <tr>
+                <td><strong>۱۲ ماهگی</strong></td>
+                <td><strong>راه رفتن</strong></td>
+                <td>نوشیدن از فنجان، تقلید کارهای دیگران</td>
+                <td>"ماما/بابا" اختصاصی + ۱ تا ۲ کلمه دیگر</td>
+            </tr>
+            <tr>
+                <td><strong>۱۵ ماهگی</strong></td>
+                <td>عقب‌عقب راه رفتن</td>
+                <td>استفاده از قاشق، ۲ مکعب روی هم</td>
+                <td>۴ تا ۶ کلمه، دستورات ساده</td>
+            </tr>
+            <tr>
+                <td><strong>۱۸ ماهگی</strong></td>
+                <td><strong>دویدن</strong></td>
+                <td>۳ تا ۴ مکعب روی هم، لباس درآوردن</td>
+                <td>۱۰ تا ۲۵ کلمه، اعضای بدن را می‌شناسد</td>
+            </tr>
+            <tr>
+                <td><strong>۲ سالگی</strong></td>
+                <td>پله بالا/پایین (دو پا)، شوت کردن توپ</td>
+                <td>۶ مکعب روی هم، خط خطی کردن</td>
+                <td>جملات ۲ کلمه‌ای، ۵۰٪ حرف‌ها مفهوم است</td>
+            </tr>
+            <tr>
+                <td><strong>۳ سالگی</strong></td>
+                <td>پله متناوب، سه‌چرخه، <strong>Broad Jump (پرش طولی)</strong></td>
+                <td>کپی <strong>دایره</strong> ⭕️، ۸ مکعب</td>
+                <td>مفهوم "فردا/دیروز"، جملات ۳ کلمه‌ای، ۷۵٪ مفهوم</td>
+            </tr>
+            <tr>
+                <td><strong>۴ سالگی</strong></td>
+                <td>لی‌لی کردن (Hop)، تعادل خوب</td>
+                <td>کپی <strong>صلیب (+)</strong>، انسان ۳ عضوی</td>
+                <td>قصه می‌گوید، رنگ‌ها را می‌شناسد، ۱۰۰٪ مفهوم</td>
+            </tr>
+            <tr>
+                <td><strong>۵ سالگی</strong></td>
+                <td>جست و خیز (Skip)</td>
+                <td>کپی <strong>مربع</strong> 🔲، بند کفش</td>
+                <td>شمردن، متضادها را می‌فهمد</td>
+            </tr>
+            <tr>
+                <td><strong>۶ سالگی</strong></td>
+                <td>تعادل روی یک پا (۶ ثانیه)</td>
+                <td>کپی <strong>مثلث</strong> 🔺، انسان ۶ عضوی</td>
+                <td>چپ و راست را می‌شناسد</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>۲. علائم هشدار (Red Flags) ارتباط و زبان</h3>
+    <div class="alert alert-danger">
+        <strong>⚠️ در صورت مشاهده موارد زیر، ارجاع فوری الزامی است:</strong>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+            <div>
+                <ul>
+                    <li><strong>< ۶ ماهگی:</strong> عدم توجه به صدای انسان/مادر.</li>
+                    <li><strong>۱۰ ماهگی:</strong> عدم واکنش به اسم خود.</li>
+                    <li><strong>۱۰ ماهگی:</strong> تولید صدا فقط در حد جیغ و ناله.</li>
+                    <li><strong>۱۵ ماهگی:</strong> عدم واکنش به "نه"، "بای‌بای". عدم تقلید صدا.</li>
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li><strong>۲۱ ماهگی:</strong> عدم پاسخ به دستورات ("بده به من"، "بنشین").</li>
+                    <li><strong>۲۴ ماهگی:</strong> درک کمتر از ۵۰٪ کلام توسط آشنایان. عدم اشاره به اعضای بدن.</li>
+                    <li><strong>۳۰ ماهگی:</strong> عدم پرسیدن سوال (چی؟ کجا؟).</li>
+                    <li><strong>۳۶ ماهگی:</strong> صحبت برای افراد ناآشنا مفهوم نیست.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid-container">
+        <div class="card">
+            <div class="col-header">آمادگی مدرسه (School Readiness)</div>
+            <p>معیارهای ضروری برای ورود به مدرسه (۷ سالگی):</p>
+            <ul>
+                <li>✅ دانستن سن، نام و نام خانوادگی، آدرس و تلفن.</li>
+                <li>✅ توانایی کپی کردن اشکال.</li>
+                <li>✅ جدا شدن آسان از والدین.</li>
+                <li>✅ توانایی پوشیدن لباس.</li>
+                <li>✅ شمردن تا ۱۰.</li>
+                <li>✅ شناخت رنگ‌ها.</li>
+            </ul>
+        </div>
+        
+        <div class="card">
+            <div class="col-header">نکات رفتاری و عاطفی</div>
+            <ul>
+                <li><strong>اضطراب بیگانه (Stranger Anxiety):</strong> به طور طبیعی در <strong>۹ تا ۱۸ ماهگی</strong> رخ می‌دهد.</li>
+                <li><strong>لکنت زبان:</strong> در ۳-۴ سالگی شایع و طبیعی است. توصیه به والدین: صبر و حوصله، پذیرش وضعیت موقتی.</li>
+                <li><strong>زمان ارجاع لکنت:</strong> شدید باشد، همراه تیک باشد، وضعیت‌گیری بدن، یا بعد از ۴ سالگی باشد.</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2>🧑‍🎤 بخش چهارم: نوجوانی، ایمنی و انضباط</h2>
+
+    <div class="grid-container">
+        <div class="card">
+            <div class="col-header">مراحل نوجوانی</div>
+            <ul>
+                <li><strong>اوایل (Early) ۱۰-۱۳ سال:</strong> تفکر عینی. دغدغه: "آیا من طبیعی هستم؟". ارتباط سخت است.</li>
+                <li><strong>اواسط (Middle) ۱۴-۱۷ سال:</strong> اوج درگیری با والدین. رفتارهای پرخطر (رانندگی، جنسی). همسالان الگو هستند. بیشترین ریسک تصادف/خودکشی.</li>
+                <li><strong>اواخر (Late) ۱۸-۲۱ سال:</strong> تفکر انتزاعی و آینده‌نگر. هویت شکل گرفته. اضطراب جدایی ممکن است برگردد.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <div class="col-header">انضباط (Discipline)</div>
+            <ul>
+                <li><span class="badge bg-red">بدترین روش</span> تهدید به ترک کودک ("میذارمت میرم") ← اضطراب شدید.</li>
+                <li><span class="badge bg-green">بهترین روش‌ها</span>
+                    <ul>
+                        <li><strong>خاموشی (Extinction):</strong> بی‌توجهی به رفتار بد.</li>
+                        <li><strong>محروم‌سازی (Time-out):</strong> ۱ دقیقه به ازای هر سال سن (مثلاً ۵ ساله = ۵ دقیقه).</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="card card-warning">
+            <div class="col-header">ایمنی در اتومبیل</div>
+            <ul>
+                <li><strong>زیر ۲ سال:</strong> صندلی ایمنی رو به عقب (Rear-facing).</li>
+                <li><strong>۲ سال تا پیش دبستانی:</strong> صندلی رو به جلو.</li>
+                <li><strong>سن مدرسه (۸-۱۲ سال):</strong> صندلی تقویت‌شونده (Booster) با کمربند، تا زمانی که قد به <strong>۴ فوت و ۹ اینچ</strong> برسد.</li>
+                <li><strong>زیر ۱۳ سال:</strong> حتماً <strong>صندلی عقب</strong> (خطر ایربگ).</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2>🔍 بخش پنجم: غربالگری‌ها (Screening)</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 20%;">نوع غربالگری</th>
+                <th>زمان انجام</th>
+                <th>جزئیات و نکات مهم</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>بیماری قلبی (CCHD)</strong></td>
+                <td>قبل ترخیص (بعد ۲۴ ساعت)</td>
+                <td>پالس اکسیمتری دست راست + پا.<br>✅ <strong>سالم:</strong> اشباع ≥ ۹۵٪ و اختلاف ≤ ۳٪.<br>🔴 <strong>مشکوک:</strong> اشباع < ۹۰٪.</td>
+            </tr>
+            <tr>
+                <td><strong>شنوایی</strong></td>
+                <td>۱. قبل ترخیص<br>۲. یک ماهگی<br>۳. سه ماهگی</td>
+                <td>اگر مشکل داشت، <strong>قبل ۶ ماهگی</strong> مداخله درمانی.<br><strong>ریسک بالا:</strong> وزن <۱۵۰۰، بیلی‌روبین >۲۰، تعویض خون، داروی اتوتوکسیک، مننژیت.</td>
+            </tr>
+            <tr>
+                <td><strong>بینایی</strong></td>
+                <td>زیر ۱ سال: معاینه<br>اولین غربالگری رسمی: ۳ سالگی</td>
+                <td>در زیر ۱ سال تست‌های <strong>Light reflex</strong> و <strong>Cover test</strong> انجام شود.<br>شایع‌ترین علت کوری: ROP.</td>
+            </tr>
+            <tr>
+                <td><strong>متابولیک نوزادی</strong></td>
+                <td>۳-۵ روزگی</td>
+                <td>شامل: فنیل کتونوری (PKU)، گالاکتوزمی، هیپوتیروئیدی، ادرار شربت افرا (MSUD)، و گاهی فیبروز کیستیک (CF).</td>
+            </tr>
+            <tr>
+                <td><strong>کم‌خونی (Anemia)</strong></td>
+                <td>ترم: ۱۲ ماهگی<br>نارس: بدو تولد + ۴ ماهگی</td>
+                <td>تست: Hb یا Hct.<br>🔴 <strong>نکته Sickle Cell:</strong> پروفیلاکسی با <strong>پنی‌سیلین خوراکی</strong> برای پیشگیری از سپسیس.</td>
+            </tr>
+            <tr>
+                <td><strong>چربی (Lipid)</strong></td>
+                <td>همگانی: ۹-۱۱ سالگی و ۱۷-۲۱ سالگی<br>با ریسک: ۲-۸ سالگی</td>
+                <td>ریسک فاکتور: سابقه قلبی والدین، چاقی، دیابت.</td>
+            </tr>
+            <tr>
+                <td><strong>اوتیسم</strong></td>
+                <td>۱۸ و ۲۴ ماهگی</td>
+                <td>با پرسشنامه M-CHAT-R.</td>
+            </tr>
+            <tr>
+                <td><strong>فشار خون</strong></td>
+                <td>از ۳ سالگی (سالانه)</td>
+                <td>در صورت ریسک (کلیوی/قلبی) زودتر.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>🧠 بخش ششم: پاتولوژی‌ها و نورولوژی</h2>
+
+    <div class="grid-container">
+        <div class="card">
+            <div class="col-header">فلج مغزی (CP)</div>
+            
+            <p>غیر پیشرونده. شایع‌ترین فرم: <strong>اسپاستیک (۷۰-۸۰٪)</strong>.</p>
+            <ul>
+                <li><strong>دی‌پلژی:</strong> درگیری پاها > دست‌ها (خزیدن روی سینه).</li>
+                <li><strong>همی‌پلژی:</strong> یک طرف بدن.</li>
+                <li><strong>دیس‌کینتیک:</strong> حرکات غیرارادی (۱۰-۱۵٪).</li>
+                <li><strong>آتاکسیک:</strong> مشکل مخچه (<۵٪).</li>
+            </ul>
+            <hr>
+            <p><strong>ریسک فاکتورهای CP:</strong></p>
+            <ul>
+                <li>پره‌ماچوریتی، وزن < ۱۵۰۰ گرم.</li>
+                <li>پلی‌هیدرآمنیوس، اکلامپسی، خونریزی تریمستر سوم.</li>
+                <li>تب مادر، تشنج مادر.</li>
+                <li>مصرف هورمون تیروئید/استروژن توسط مادر.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <div class="col-header">ناتوانی ذهنی (Intellectual Disability)</div>
+            <p>طبقه‌بندی بر اساس ICD-10 IQ:</p>
+            <table style="margin-top: 10px;">
+                <tr>
+                    <th>سطح</th>
+                    <th>محدوده IQ</th>
+                </tr>
+                <tr>
+                    <td>خفیف (Mild)</td>
+                    <td>۵۰-۵۵ تا ۷۰</td>
+                </tr>
+                <tr>
+                    <td>متوسط (Moderate)</td>
+                    <td>۳۵-۴۰ تا ۵۰-۵۵</td>
+                </tr>
+                <tr>
+                    <td>شدید (Severe)</td>
+                    <td>۲۰-۲۵ تا ۳۵-۴۰</td>
+                </tr>
+                <tr>
+                    <td>عمیق (Profound)</td>
+                    <td>کمتر از ۲۰ تا ۲۵</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="card card-success">
+            <div class="col-header">اقدامات تشخیصی مهم</div>
+            <ul>
+                <li><strong>تأخیر تکلم:</strong> اولین قدم ارزیابی <strong>شنوایی</strong> است.</li>
+                <li><strong>عدم لبخند/نیستاگموس:</strong> ارجاع به <strong>چشم‌پزشک</strong> (بررسی بینایی).</li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>
